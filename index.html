@@ -1,77 +1,3 @@
-<!DOCTYPE html>
-<html lang="de">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Psychotherapie braucht eine Stimme</title>
-<style>
-body{
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
-    background:#f4f6fb;
-    margin:0;
-    padding:30px;
-}
-.container{
-    max-width:650px;
-    margin:auto;
-    background:white;
-    padding:30px;
-    border-radius:18px;
-    box-shadow:0 10px 30px rgba(0,0,0,.08);
-}
-h1{
-    text-align:center;
-}
-p{
-    text-align:center;
-    color:#555;
-}
-button{
-    width:100%;
-    padding:18px;
-    margin-top:15px;
-    border:none;
-    border-radius:12px;
-    font-size:18px;
-    cursor:pointer;
-    background:#2563eb;
-    color:white;
-}
-button:hover{
-    opacity:.9;
-}
-</style>
-</head>
-
-<body>
-
-<div class="container">
-
-<h1>📧 Psychotherapie braucht eine Stimme</h1>
-
-<p>Wähle die passende Vorlage aus.</p>
-
-<button onclick="mailBuerger()">👤 Ich bin Bürger:in</button>
-
-<button onclick="mailAngehoerige()">❤️ Ich bin Angehörige:r</button>
-
-<button onclick="mailPatient()">🧠 Ich bin Patient:in</button>
-
-<button onclick="mailTherapeut()">👩‍⚕️ Ich bin Psychotherapeut:in</button>
-
-</div>
-
-<script>
-
-function openMail(subject,body){
-
-window.location.href=
-"mailto:info@fernsehmacher.de"
-+"?subject="+encodeURIComponent(subject)
-+"&body="+encodeURIComponent(body);
-
-}
-
 function mailBuerger(){
 
 openMail(
@@ -80,9 +6,7 @@ openMail(
 
 `Sehr geehrtes Lanz-Team,
 
-ich mache mir große Sorgen um die Zukunft der psychotherapeutischen Versorgung in Deutschland.
-
-Bitte greifen Sie dieses wichtige Thema in Ihrer Sendung auf.
+als Bürgerin mache ich mir große Sorgen um die Zukunft der psychotherapeutischen Versorgung. Psychische Erkrankungen können jede Familie treffen. Bitte greifen Sie dieses wichtige Thema in Ihrer Sendung auf.
 
 Vielen Dank!`
 
@@ -98,9 +22,7 @@ openMail(
 
 `Sehr geehrtes Lanz-Team,
 
-psychische Erkrankungen betreffen auch Familien.
-
-Bitte berichten Sie über dieses wichtige Thema.
+ich habe erlebt, wie wichtig Psychotherapie für Menschen sein kann. Deshalb wünsche ich mir, dass Sie die Folgen der aktuellen Entwicklungen öffentlich thematisieren.
 
 Vielen Dank!`
 
@@ -112,13 +34,11 @@ function mailPatient(){
 
 openMail(
 
-"Psychotherapie rettet Leben",
+"Psychotherapie kann Leben verändern",
 
 `Sehr geehrtes Lanz-Team,
 
-Psychotherapie hat mein Leben positiv verändert.
-
-Bitte machen Sie dieses Thema in Ihrer Sendung sichtbar.
+Psychotherapie hat mein Leben verändert. Es macht mir große Sorgen, dass der Zugang für andere Menschen schwieriger werden könnte. Bitte geben Sie diesem Thema eine Stimme.
 
 Vielen Dank!`
 
@@ -134,17 +54,10 @@ openMail(
 
 `Sehr geehrtes Lanz-Team,
 
-als Psychotherapeut:in mache ich mir große Sorgen um die zukünftige Versorgung unserer Patientinnen und Patienten.
-
-Bitte greifen Sie dieses Thema auf.
+als Psychotherapeutin sorge ich mich vor allem um meine Patientinnen und Patienten. Schon heute warten viele Menschen viel zu lange auf Hilfe. Bitte machen Sie dieses Thema zum Gegenstand Ihrer Sendung.
 
 Vielen Dank!`
 
 );
 
 }
-
-</script>
-
-</body>
-</html>
